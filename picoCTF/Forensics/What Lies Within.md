@@ -8,7 +8,7 @@
 とりあえずzstegやったらflagでてきた。  
 
 user@DESKTOP-EHTT97D:/mnt/c/Users/user$ zsteg buildings.png  
-b1,rgb,lsb,xy       .. text: "academy{h1d1ng_1n_th3_b1t5}"  
+b1,rgb,lsb,xy       .. text: "academy{h1d1ng_1n_th3_****}"  
 b2,b,lsb,xy         .. text: "XuH}p#8Iy="  
 b3,abgr,msb,xy      .. text: "t@Wp-_tH_v\r"  
 b4,r,lsb,xy         .. text: "fdD\"\"\"\" "  
