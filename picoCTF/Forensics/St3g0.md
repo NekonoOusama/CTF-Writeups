@@ -5,29 +5,27 @@
 
 
 ## 2. 調査過程
-とりあえずfileで見てPNGデータであることは確認。
-次にcat | grep -o academyでflagが入っていないかを確認。
-そのあと詰まったのでヒントを見てAIに相談してみた。
+とりあえずfileで見てPNGデータであることは確認。  
+次にcat | grep -o academyでflagが入っていないかを確認。  
+そのあと詰まったのでヒントを見てAIに相談してみた。  
 
-するとzstegというコマンドがあることを教えてくれたのでやってみることにした。
+するとzstegというコマンドがあることを教えてくれたのでやってみることにした。  
 
-zsteg academy.flag.png
+zsteg academy.flag.png  
 
-b1,rgb,lsb,xy       .. text: "academy{7h3r3_15_n0_5p00n_7e497237}$t3g0"
-b1,rgba,msb,xy      .. text: "2TAF0RU6r"
-b1,abgr,lsb,xy      .. text: "E2A5q4E%uSA"
-b2,b,lsb,xy         .. text: "AAAPAAQTAAA"
-b3,r,msb,xy         .. file: Applesoft BASIC program data, first line number 18
-b4,r,lsb,xy         .. file: Targa image data - Map (16-257) 65536 x 4097 x 1 +257 +4369 - 1-bit alpha - right
-b4,b,lsb,xy         .. file: Targa image data 272 x 17 x 16 +272 +272 - 1-bit alpha "\020\001\021\001\021\020\020\001\020\001\020\001"
-実行するとflagが出てきたので入力
+b1,rgb,lsb,xy       .. text: "academy{7h3r3_15_n0_5p00n_7e497237}$t3g0"  
+b1,rgba,msb,xy      .. text: "2TAF0RU6r"  
+b1,abgr,lsb,xy      .. text: "E2A5q4E%uSA"  
+b2,b,lsb,xy         .. text: "AAAPAAQTAAA"  
+b3,r,msb,xy         .. file: Applesoft BASIC program data, first line number 18  
+b4,r,lsb,xy         .. file: Targa image data - Map (16-257) 65536 x 4097 x 1 +257 +4369 - 1-bit alpha - right  
+b4,b,lsb,xy         .. file: Targa image data 272 x 17 x 16 +272 +272 - 1-bit alpha "\020\001\021\001\021\020\020\001\020\001\020\001"  
+実行するとflagが出てきたので入力  
 
 
 ## 3. 使用したコマンド
-file academy.flag.png
-cat academy.flag.png | grep -o academy
-cat academy.flag.png
-zsteg academy.flag.png
+file academy.flag.png  
+zsteg academy.flag.png  
 
 
 ## 4. 解法
