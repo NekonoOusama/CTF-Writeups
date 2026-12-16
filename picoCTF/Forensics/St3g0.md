@@ -10,7 +10,9 @@
 そのあと詰まったのでヒントを見てAIに相談してみた。
 
 するとzstegというコマンドがあることを教えてくれたのでやってみることにした。
-user@DESKTOP-EHTT97D:/mnt/c/Users/user$ zsteg academy.flag.png
+
+zsteg academy.flag.png
+
 b1,rgb,lsb,xy       .. text: "academy{7h3r3_15_n0_5p00n_7e497237}$t3g0"
 b1,rgba,msb,xy      .. text: "2TAF0RU6r"
 b1,abgr,lsb,xy      .. text: "E2A5q4E%uSA"
