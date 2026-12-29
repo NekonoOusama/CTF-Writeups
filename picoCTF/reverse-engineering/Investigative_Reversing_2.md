@@ -73,6 +73,18 @@ Pythonでの実装の仕方。
 AIにやってもらってたら一生できるようになる気がしない。特にデコンパイルされた文字を読み取る過程。   
 
 
+（追記）   
+デコンパイル攻略完了。   
+
+<img width="648" height="1382" alt="image" src="https://github.com/user-attachments/assets/7c09ea73-08bc-46e3-aa86-4258711c7ac6" />
+   
+   
+codeCharの中身   
+<img width="532" height="226" alt="image" src="https://github.com/user-attachments/assets/8252576d-4a66-48c5-9d94-f50620ad8c03" />
+
+flag_wordとかにはバイトの情報が入ってて、flag_word[1]は1つ目のバイトのことだよ。ビットではない。   
+codeCharのなかではバイトをスワイプさせて取り出したい数字を一ビット目にセットして& 1 (0000,0001のこと)することで一ビット目を取り出してpicture_biteの最下位ビットに埋め込んでるよ。   
+
 実施日時: 　2026年12月29日
 
 URL:https://learn.cylabacademy.org/learning-paths/9/71
